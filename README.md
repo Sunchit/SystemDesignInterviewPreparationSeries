@@ -109,6 +109,9 @@ Whether you're walking into your first system design interview or you're the one
 | 90 | Architect Caching Decision Tree: The 3 Questions Every Developer Must Learn | [Read](./Day90_Architect_Caching_Decision_Tree_Three_Questions.md) |
 | 91 | Database Sharding Decision Tree for Scale and Performance | [Read](./Day91_Database_Sharding_Decision_Tree_For_Scale_And_Performance.md) |
 | 92 | Architect’s Messaging System Decision Tree: Kafka vs RabbitMQ vs SQS vs SNS | [Read](./Day92_Architect_Messaging_System_Decision_Tree.md) |
+| 93 | Architect API Design Decision Tree: REST JSON vs REST Protobuf vs GraphQL vs gRPC vs Streaming | [Read](./Day93_Architect_API_Design_Decision_Tree.md) |
+| 94 | Architecture Decision Tree: Monolith vs Modular Monolith vs Microservices | [Read](./Day94_Architecture_Decision_Tree_Monolith_Modular_Monolith_Microservices.md) |
+| 95 | Caching Strategy and Invalidation Decision Tree: TTL vs Write Through vs Write Behind vs Event Driven | [Read](./Day95_Caching_Strategy_And_Invalidation_Decision_Tree.md) |
 
 ---
 
