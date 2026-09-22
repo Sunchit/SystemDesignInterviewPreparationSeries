@@ -113,6 +113,7 @@ Whether you're walking into your first system design interview or you're the one
 | 94 | Architecture Decision Tree: Monolith vs Modular Monolith vs Microservices | [Read](./Day94_Architecture_Decision_Tree_Monolith_Modular_Monolith_Microservices.md) |
 | 95 | Caching Strategy and Invalidation Decision Tree: TTL vs Write Through vs Write Behind vs Event Driven | [Read](./Day95_Caching_Strategy_And_Invalidation_Decision_Tree.md) |
 | 96 | The Seven Principles of Scalable Microservice Architecture | [Read](./Day96_Seven_Principles_of_Scalable_Microservice_Architecture.md) |
+| 97 | Disaster Recovery Workflow for Regional Failover | [Read](./Day97_Disaster_Recovery_Workflow_Regional_Failover_Playbook.md) |
 
 ---
 
