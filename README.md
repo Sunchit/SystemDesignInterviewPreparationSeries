@@ -112,6 +112,7 @@ Whether you're walking into your first system design interview or you're the one
 | 93 | Architect API Design Decision Tree: REST JSON vs REST Protobuf vs GraphQL vs gRPC vs Streaming | [Read](./Day93_Architect_API_Design_Decision_Tree.md) |
 | 94 | Architecture Decision Tree: Monolith vs Modular Monolith vs Microservices | [Read](./Day94_Architecture_Decision_Tree_Monolith_Modular_Monolith_Microservices.md) |
 | 95 | Caching Strategy and Invalidation Decision Tree: TTL vs Write Through vs Write Behind vs Event Driven | [Read](./Day95_Caching_Strategy_And_Invalidation_Decision_Tree.md) |
+| 96 | The Seven Principles of Scalable Microservice Architecture | [Read](./Day96_Seven_Principles_of_Scalable_Microservice_Architecture.md) |
 
 ---
 
