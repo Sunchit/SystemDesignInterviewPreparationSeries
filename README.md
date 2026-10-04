@@ -116,6 +116,7 @@ Whether you're walking into your first system design interview or you're the one
 | 97 | Disaster Recovery Workflow for Regional Failover | [Read](./Day97_Disaster_Recovery_Workflow_Regional_Failover_Playbook.md) |
 | 98 | Single Region to Multi Region Cache Migration Without Downtime | [Read](./Day98_Single_Region_To_Multi_Region_Cache_Migration.md) |
 | 99 | Launch Scaling Strategy from Zero to Millions | [Read](./Day99_Launch_Scaling_Strategy_Zero_To_Millions.md) |
+| 100 | Thank You and Closing Note | [Read](./Day100_Thank_You_Closing_System_Design_Interview_Preparation_Series.md) |
 
 ---
 
