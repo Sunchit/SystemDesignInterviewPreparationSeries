@@ -114,6 +114,8 @@ Whether you're walking into your first system design interview or you're the one
 | 95 | Caching Strategy and Invalidation Decision Tree: TTL vs Write Through vs Write Behind vs Event Driven | [Read](./Day95_Caching_Strategy_And_Invalidation_Decision_Tree.md) |
 | 96 | The Seven Principles of Scalable Microservice Architecture | [Read](./Day96_Seven_Principles_of_Scalable_Microservice_Architecture.md) |
 | 97 | Disaster Recovery Workflow for Regional Failover | [Read](./Day97_Disaster_Recovery_Workflow_Regional_Failover_Playbook.md) |
+| 98 | Single Region to Multi Region Cache Migration Without Downtime | [Read](./Day98_Single_Region_To_Multi_Region_Cache_Migration.md) |
+| 99 | Launch Scaling Strategy from Zero to Millions | [Read](./Day99_Launch_Scaling_Strategy_Zero_To_Millions.md) |
 
 ---
 
